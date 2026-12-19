@@ -1,9 +1,9 @@
 # Sales-Analytics
 
-SQL queries from my Data Analytics course, written in Google BigQuery.
+SQL queries from my works, written in Google BigQuery.
 The project analyses an online store's account registrations, email campaigns, revenue vs. forecast and marketing costs.
 
-> **Note:** the data is a training dataset provided by the course. Revenue and cost values are shown in the dataset's own currency units (currency is not specified). Insights below describe this dataset only.
+> **Note:** revenue and cost values are shown in the dataset's own currency units (currency is not specified).
 
 ## Dataset overview
 
