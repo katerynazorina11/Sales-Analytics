@@ -4,7 +4,7 @@ select
   sum(day_predict) over(order by day) as cumulative_predict,
 
 
-  sum(day_revenue) over(order by day) / sum(day_predict) over(order by day)*100 as percent_cumulative_revenue_pridict,
+  sum(day_revenue) over(order by day) / sum(day_predict) over(order by day)*100 as percent_cumulative_revenue_predict
 from(
   select
     day,
