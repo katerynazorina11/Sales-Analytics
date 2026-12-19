@@ -1,6 +1,6 @@
 # Sales-Analytics
 
-SQL queries from my Data Analytics course, written in BigQuery.
+SQL queries from my works, written in BigQuery.
 The queries analyse account registrations, email campaign activity and revenue against forecast.
 
 ## Queries
